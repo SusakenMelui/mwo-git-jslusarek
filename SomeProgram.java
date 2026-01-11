@@ -3,4 +3,12 @@ public class SomeProgram {
       System.out.println("We are learning to use Git."); 
       System.out.println("This is our second line of code.");
     }
+	
+	
+	public void manageTheSatellite() {
+		
+	//TODO implement
+	
+	}
+	
 }
