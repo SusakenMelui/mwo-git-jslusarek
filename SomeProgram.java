@@ -4,7 +4,17 @@ public class SomeProgram {
       System.out.println("This is our second line of code.");
     }
 	
+
 	public void manageRockets() {
 		//TODO
 	}
+
+	
+	public void manageTheSatellite() {
+		
+		//TODO implement
+	
+	}
+	
+
 }
